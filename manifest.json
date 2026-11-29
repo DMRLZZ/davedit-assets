@@ -1,0 +1,126 @@
+{
+    "version":  1,
+    "repo":  "DMRLZZ/davedit-assets",
+    "release_tag":  "v1.0.0",
+    "packs":  [
+                  {
+                      "id":  "viral-display",
+                      "name":  "Viral Display",
+                      "category":  "fonts",
+                      "description":  "High-impact display typefaces built for Reels, Shorts, and YouTube hooks.",
+                      "license":  "SIL OFL 1.1",
+                      "font_count":  7,
+                      "families":  [
+                                       "Bebas Neue",
+                                       "Anton",
+                                       "Oswald",
+                                       "Syne",
+                                       "Archivo Black",
+                                       "Bricolage Grotesque",
+                                       "Rubik"
+                                   ],
+                      "size_bytes":  731341,
+                      "sha256":  "7ccbd2ae7889cd1113fa6a828ad76d0f1e81e9921d7d71b13792cb43d281903c",
+                      "download_url":  "https://github.com/DMRLZZ/davedit-assets/releases/download/v1.0.0/viral-display.zip",
+                      "blake3":  "cdd0c0d1d019b8f354ccacc93d65fa4ba2153e062748bbdddefb2399e6a03e8b"
+                  },
+                  {
+                      "id":  "clean-sans",
+                      "name":  "Clean Sans UI",
+                      "category":  "fonts",
+                      "description":  "Geometric and grotesk UI sans families for subtitles, lower-thirds, and captions.",
+                      "license":  "SIL OFL 1.1",
+                      "font_count":  7,
+                      "families":  [
+                                       "Space Grotesk",
+                                       "Plus Jakarta Sans",
+                                       "Outfit",
+                                       "Manrope",
+                                       "Inter",
+                                       "DM Sans",
+                                       "Sora"
+                                   ],
+                      "size_bytes":  911237,
+                      "sha256":  "318d3f11f9efc880fcbb3907114a8a654b09f17cc11746587203045c716b67ad",
+                      "download_url":  "https://github.com/DMRLZZ/davedit-assets/releases/download/v1.0.0/clean-sans.zip",
+                      "blake3":  "80c5299e0363d0193ffec9f13eb7c991af3859dbd9e5d081d680da537b9619ce"
+                  },
+                  {
+                      "id":  "editorial-serif",
+                      "name":  "Editorial Serif",
+                      "category":  "fonts",
+                      "description":  "Refined high-contrast serifs for storytelling, documentaries, and calm quotes.",
+                      "license":  "SIL OFL 1.1",
+                      "font_count":  6,
+                      "families":  [
+                                       "Instrument Serif",
+                                       "Fraunces",
+                                       "Lora",
+                                       "Cormorant Garamond",
+                                       "DM Serif Display",
+                                       "Newsreader"
+                                   ],
+                      "size_bytes":  1036612,
+                      "sha256":  "d0ec94f80e8b198cefb67bad3e13134df44bb7c90d4b213efe4367aed64b9601",
+                      "download_url":  "https://github.com/DMRLZZ/davedit-assets/releases/download/v1.0.0/editorial-serif.zip",
+                      "blake3":  "4d1e7a1c5bcf74a2f51ad3a90169444b88da868f043cee7754777f75f1108e4d"
+                  },
+                  {
+                      "id":  "mono-tech",
+                      "name":  "Mono \u0026 Dev",
+                      "category":  "fonts",
+                      "description":  "Crisp monospace fonts for terminal overlays, AI walkthroughs, and devlogs.",
+                      "license":  "SIL OFL 1.1",
+                      "font_count":  7,
+                      "families":  [
+                                       "JetBrains Mono",
+                                       "IBM Plex Mono",
+                                       "Space Mono",
+                                       "Fira Code",
+                                       "Azeret Mono"
+                                   ],
+                      "size_bytes":  505372,
+                      "sha256":  "4a1ae6e409989c673c3d3d34ca00fc92d1b2b27f238216cb0434be0a819da6b4",
+                      "download_url":  "https://github.com/DMRLZZ/davedit-assets/releases/download/v1.0.0/mono-tech.zip",
+                      "blake3":  "c50edc624c4126f5165a2c00820e669a74a92647ec8142a70c301ff988b291ae"
+                  },
+                  {
+                      "id":  "condensed-shorts",
+                      "name":  "Condensed Shorts",
+                      "category":  "fonts",
+                      "description":  "Tall narrow faces engineered for 9:16 vertical rhythm and punchy word cuts.",
+                      "license":  "SIL OFL 1.1",
+                      "font_count":  7,
+                      "families":  [
+                                       "Barlow Condensed",
+                                       "Antonio",
+                                       "Fjalla One",
+                                       "League Gothic",
+                                       "Teko",
+                                       "Big Shoulders Display"
+                                   ],
+                      "size_bytes":  527059,
+                      "sha256":  "0b90e25b7de53e1790ce58d02bb547cd984c32e745b117cae5c3f89c5b86e5ae",
+                      "download_url":  "https://github.com/DMRLZZ/davedit-assets/releases/download/v1.0.0/condensed-shorts.zip",
+                      "blake3":  "a9bbfa60783cc31234953daa08179fca1828d8e1dcfffecab67aac06922bd3a7"
+                  },
+                  {
+                      "id":  "script-hand",
+                      "name":  "Script \u0026 Hand",
+                      "category":  "fonts",
+                      "description":  "Expressive brush and handwritten accents for emphasis words and callouts.",
+                      "license":  "SIL OFL 1.1",
+                      "font_count":  4,
+                      "families":  [
+                                       "Caveat",
+                                       "Pacifico",
+                                       "Dancing Script",
+                                       "Shadows Into Light"
+                                   ],
+                      "size_bytes":  475246,
+                      "sha256":  "e4e3a71b936be84caf111257e07768e6e842a0da76ba50c0c98c9eb6bc9e9aeb",
+                      "download_url":  "https://github.com/DMRLZZ/davedit-assets/releases/download/v1.0.0/script-hand.zip",
+                      "blake3":  "b076153728b41275c711b4538f54a2d40450a444a467468293e9532c7dcc3fc7"
+                  }
+              ]
+}
